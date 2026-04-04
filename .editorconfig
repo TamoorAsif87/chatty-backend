@@ -1,0 +1,29 @@
+# Top-most EditorConfig file
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Default: 2 spaces for everything
+indent_style = space
+indent_size = 2
+
+# TypeScript files
+[*.ts]
+indent_style = space
+indent_size = 2
+
+[*.tsx]
+indent_style = space
+indent_size = 2
+
+# JSON (configs, tsconfig, etc.)
+[*.json]
+indent_size = 2
+
+# Markdown (keep trailing spaces for formatting)
+[*.md]
+trim_trailing_whitespace = false
